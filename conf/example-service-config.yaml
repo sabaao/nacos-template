@@ -1,0 +1,15 @@
+# Example Business Configuration (service-a-dev.yaml)
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/db_a
+    username: user_a
+    password: password_a
+
+app:
+  feature-flags:
+    new-ui: true
+    beta-test: false
+  timeout-ms: 5000
